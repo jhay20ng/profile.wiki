@@ -3,7 +3,7 @@
    * TEL: 055-249-2172 
    * E-mail: jhayeong@kyungnam.ac.kr
    * 51767 경상남도 창원시 마산합포구 경남대학로 7(월영동) 고운관 323호
-     Goungwan 323, 7 Kyungnamdaehak-ro, Masanhappo-gu, Changwon-si, Gyeongsangnam-do 51767, Korea, Republic Of.
+     ``Goungwan 323, 7 Kyungnamdaehak-ro, Masanhappo-gu, Changwon-si, Gyeongsangnam-do 51767, Korea, Republic Of.
 
 # 학    력 
    * 1994.03.01 - 1997.02.22  창원여자고등학교 
