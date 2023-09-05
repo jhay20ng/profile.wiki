@@ -7,9 +7,7 @@
    * 1997.03.03 - 2001.02.24  동아대학교 도시조경학부 도시공학전공
    * 2001.03.02 - 2003.02.21  동아대학교 대학원 도시공학전공(공학석사 ; 2003.02.21)
    * 2005.10.01 - 2008.09.24  교토대학 공과대학원 도시사회공학과 도시계획 및 관리 시스템 공학전공(공학박사; 2008.09.04)
-
-***
-영) Kyoto University/ Urban Planning/ Planning and Management System Engineering/ D.ENG
+> 영) Kyoto University/ Urban Planning/ Planning and Management System Engineering/ D.ENG
   
 # 경    력 
    * 2008.10.01 - 2013.03.31  교토대학 공과대학원 인간안전보장공학 교육 프로그램 연구원
