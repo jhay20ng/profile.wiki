@@ -73,7 +73,7 @@
 
    [구글 스칼라(Hayeong Jeong)](https://scholar.google.com/citations?user=gCKZLGcAAAAJ&hl=ja)
 
-  ## 저서
+  ## 【저서】
   1. 해외저서 The Role of Identity in Community Activities of Marginal Rural Areas,, Springer, 73-96, 2019 (분담집필)
   2. 국내저서 위기지역 혁신 거버넌스: 자발적 조직과 지역정체성만타. 2018(공동편집)
   3. 국내저서 코퍼스분석과 공적토론연구: 문제 발굴과 의사결정을 위한 빅데이터 과학. 만타. 2018(공동편집)
@@ -111,7 +111,7 @@
   33. 해외저서 “The benefit and cost allocation of the conservation projects of a rural landscape”, Vol.3, pp.139-148, MARG. 2008. (분담집필)
   34. 해외저서 “Third party reviews and trust formation in forest management”, Vol.3, pp.117-126, MARG, 2008 (분담집필)
 
-  ## 연구과제
+  ## 【연구과제】
   1. 국내개인 2023-2026 빈집 예측을 위한 3차원 공간융합 빅데이터 활용 지역사회 맞춤형 주거환경 모니터링 체계 구축 방안, 한국연구재단 신진연구자지원사업(2023S1A5A80774211160882103840101)
   2. 국내개인 2021-2023 창원배후도시 지구단위계획 재정비 수립 용역 사례조사 및 적용 방안, 민간위탁과제
   3. 국내개인 2018–2020 철강산업 스마트 밸류체인 구축을 위한 인공지능 예측 기반의 판매/생산 PSI 최적화 기술 개발, SMTECH.
