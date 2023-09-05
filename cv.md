@@ -1,6 +1,6 @@
 # 인적사항
-   성    명:  정  하  영 (鄭 蝦 榮 / Hayeong, Jeong) 
-   연 락 처:  055-249-2172 / e-mail : jhayeong@kyungnam.ac.kr
+   * 성    명:  정  하  영 (鄭 蝦 榮 / Hayeong, Jeong) 
+   * 연 락 처:  055-249-2172 / e-mail : jhayeong@kyungnam.ac.kr
 
 # 학    력 
    1994.03.01 ～ 1997.02.22  창원여자고등학교 
